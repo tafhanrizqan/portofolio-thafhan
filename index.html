@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thafhan Rizqan Hasya Fauzani — Portofolio Data Analyst &amp; Machine Learning</title>
+  <meta
+    name="description"
+    content="Portofolio pribadi Thafhan Rizqan Hasya Fauzani, lulusan S1 Informatika Telkom University dengan keahlian di bidang Analisis Data, Visualisasi Data, SQL, Python, Power BI, dan Machine Learning."
+  />
+  <meta name="author" content="Thafhan Rizqan Hasya Fauzani" />
+
+  <!-- Open Graph Dasar -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="Thafhan Rizqan Hasya Fauzani — Portofolio Data Analyst" />
+  <meta
+    property="og:description"
+    content="Lulusan S1 Informatika Telkom University yang berfokus pada analisis data, visualisasi interaktif, dan pemodelan prediktif berbasis Python, SQL, Excel, dan Power BI."
+  />
+  <!-- TODO: Tambahkan URL gambar pratinjau og:image setelah website di-deploy -->
+  <!-- <meta property="og:image" content="https://domain-anda.vercel.app/assets/og-preview.png" /> -->
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Google Fonts: Space Grotesk (Heading), Inter (Body), JetBrains Mono (Code Card) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===================== 1. NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Beranda Thafhan Rizqan">
+        <img src="assets/profile.jpg" alt="Thafhan Rizqan" class="logo-mark" width="32" height="32" />
+        <span class="logo-text">Thafhan<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#education" class="nav-link">Pendidikan</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#demos" class="nav-link">Demo</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#skills" class="nav-link">Keahlian</a>
+        <a href="#certifications" class="nav-link">Sertifikasi</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Ubah tema gelap atau terang"
+          title="Ubah tema"
+        >
+          <i data-lucide="sun" class="icon-sun"></i>
+          <i data-lucide="moon" class="icon-moon"></i>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn hamburger-btn"
+          id="hamburger-btn"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <i data-lucide="menu" class="icon-menu"></i>
+          <i data-lucide="x" class="icon-close"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== 2. HERO SECTION ===================== -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content" data-aos="fade-up">
+          <div class="status-badge">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>Terbuka untuk Peluang</span>
+          </div>
+
+          <h1 class="hero-name">THAFHAN RIZQAN HASYA FAUZANI</h1>
+
+          <p class="hero-role">
+            <span class="role-prefix">Saya seorang </span>
+            <span class="typing-text" id="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-summary">
+            Lulusan S1 Informatika dari Telkom University yang analitis dan berorientasi pada detail,
+            berpengalaman dalam analisis data, pembersihan data, visualisasi interaktif, serta
+            pemodelan prediktif. Terampil mengolah dataset kompleks menggunakan SQL, Excel,
+            Power BI, dan Python menjadi wawasan yang mendukung pengambilan keputusan bisnis.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-pill">
+              <i data-lucide="map-pin"></i>
+              Bandung, Indonesia
+            </span>
+            <span class="meta-pill">
+              <i data-lucide="graduation-cap"></i>
+              Telkom University • IPK 3,34 / 4,00
+            </span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <i data-lucide="send"></i>
+              <span>Hubungi Saya</span>
+            </a>
+
+            <!-- TODO: Letakkan file CV PDF Anda dengan nama cv.pdf di dalam folder assets/ -->
+            <a
+              href="assets/cv.pdf"
+              download="CV_Thafhan_Rizqan_Hasya_Fauzani.pdf"
+              class="btn btn-secondary"
+              id="download-cv-btn"
+            >
+              <i data-lucide="download"></i>
+              <span>Unduh CV</span>
+            </a>
+
+            <!-- TODO: Ganti href di bawah ini dengan URL profil GitHub Anda yang sebenarnya -->
+            <a
+              href="https://github.com/username-github-anda"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+              aria-label="Profil GitHub (TODO: Perbarui link)"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-aos="fade-left" data-aos-delay="120">
+          <!-- Bingkai Foto Profil Minimalis -->
+          <div class="profile-frame">
+            <!-- TODO: Ganti assets/profile-placeholder.svg dengan foto profil asli Anda (misalnya assets/profile.jpg) -->
+            <img
+              src="assets/profile.jpg"
+              alt="Foto profil Thafhan Rizqan Hasya Fauzani"
+              class="profile-img"
+              width="260"
+              height="260"
+            />
+          </div>
+
+          <!-- Ringkasan Statistik Minimalis -->
+          <div class="hero-stats-grid">
+            <div class="stat-tile glass-card">
+              <span class="stat-value">3,34 / 4,00</span>
+              <span class="stat-label">IPK Informatika</span>
+            </div>
+            <div class="stat-tile glass-card">
+              <span class="stat-value">Python • SQL</span>
+              <span class="stat-label">Power BI &amp; Excel</span>
+            </div>
+            <div class="stat-tile glass-card">
+              <span class="stat-value">92,4% Akurasi</span>
+              <span class="stat-label">Riset IEEE ICICoS</span>
+            </div>
+          </div>
+
+          <!-- Kartu Editor Kode profile.py -->
+          <div class="code-card glass-card" aria-label="Ringkasan profil dalam format kode">
+            <div class="code-header">
+              <div class="code-dots" aria-hidden="true">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="code-filename">profile.py</span>
+            </div>
+            <pre class="code-body"><code><span class="tok-kw">profil</span> = {
+    <span class="tok-key">"nama"</span>: <span class="tok-str">"Thafhan Rizqan Hasya Fauzani"</span>,
+    <span class="tok-key">"gelar"</span>: <span class="tok-str">"S1 Informatika (Telkom University)"</span>,
+    <span class="tok-key">"fokus"</span>: <span class="tok-str">"Data Analyst &amp; Predictive Modeling"</span>,
+    <span class="tok-key">"stack"</span>: [<span class="tok-str">"Python"</span>, <span class="tok-str">"SQL"</span>, <span class="tok-str">"Power BI"</span>, <span class="tok-str">"Excel"</span>]
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. TENTANG SAYA ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Tentang Saya</span>
+          <h2 class="section-title">Mengubah Data Mentah Menjadi Wawasan Strategis</h2>
+          <p class="section-subtitle">
+            Menggabungkan ketelitian analitis, pembersihan data yang sistematis, dan pemodelan prediktif
+            untuk mendukung pengambilan keputusan berbasis bukti.
+          </p>
+        </div>
+
+        <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="about-text">
+            <p>
+              Saya adalah lulusan baru S1 Informatika dari <strong>Telkom University</strong> (2022–2026)
+              dengan ketertarikan kuat untuk berkarier sebagai <strong>Data Analyst</strong>. Sepanjang studi
+              dan pengalaman proyek, saya terbiasa menangani siklus data secara menyeluruh—mulai dari
+              pengambilan data melalui API dan basis data relasional, standardisasi serta pembersihan data,
+              hingga merancang dasbor interaktif dan laporan otomatis.
+            </p>
+            <p>
+              Selain eksplorasi data bisnis dan publik, saya juga mendalami riset pembelajaran mesin melalui
+              penelitian tugas akhir penerapan algoritma <em>Glowworm Swarm Optimization–SVM</em> untuk prediksi
+              senyawa antikanker yang dipublikasikan pada prosiding konferensi internasional <strong>IEEE ICICoS 2026</strong>.
+              Pengalaman magang sebagai <em>Software Engineer Intern</em> serta peran aktif di organisasi mahasiswa
+              turut membentuk kemampuan kolaborasi lintas tim, komunikasi, dan pemecahan masalah saya.
+            </p>
+          </div>
+
+          <div class="strength-chips" aria-label="Kekuatan utama">
+            <div class="strength-chip">
+              <i data-lucide="sparkles"></i>
+              <span>Pembersihan &amp; Kualitas Data</span>
+            </div>
+            <div class="strength-chip">
+              <i data-lucide="layout-dashboard"></i>
+              <span>Visualisasi &amp; Dasbor Interaktif</span>
+            </div>
+            <div class="strength-chip">
+              <i data-lucide="brain-circuit"></i>
+              <span>Pemodelan Prediktif (ML)</span>
+            </div>
+            <div class="strength-chip">
+              <i data-lucide="users"></i>
+              <span>Kolaborasi &amp; Pemecahan Masalah</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. PENDIDIKAN ===================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Pendidikan</span>
+          <h2 class="section-title">Latar Belakang Akademik</h2>
+          <p class="section-subtitle">
+            Fondasi kuat di bidang ilmu komputer, statistika, basis data, dan pembelajaran mesin.
+          </p>
+        </div>
+
+        <article class="edu-card glass-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="edu-top">
+            <div>
+              <div class="edu-badge-row">
+                <span class="pill-badge">Sep 2022 – Agu 2026</span>
+                <span class="pill-badge accent">IPK 3,34 / 4,00</span>
+              </div>
+              <h3 class="edu-campus">Telkom University</h3>
+              <p class="edu-degree">S1 Informatika (Bachelor of Informatics) • Bandung, Indonesia</p>
+            </div>
+            <div class="edu-icon-box" aria-hidden="true">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+          </div>
+
+          <div class="edu-highlights">
+            <div class="edu-highlight-item">
+              <h4><i data-lucide="book-open"></i> Tugas Akhir</h4>
+              <p>
+                <em>Implementation of Glowworm Swarm Optimization-SVM Method for Predicting ULK1 Inhibitors as Anti-Cancer Agent</em>
+                (Implementasi Metode GSO-SVM untuk Prediksi Inhibitor ULK1 sebagai Agen Antikanker).
+              </p>
+            </div>
+            <div class="edu-highlight-item">
+              <h4><i data-lucide="file-check-2"></i> Publikasi Ilmiah</h4>
+              <p>
+                Mempublikasikan 1 makalah penelitian di prosiding konferensi internasional <strong>IEEE (ICICoS 2026)</strong>
+                yang membahas machine learning, algoritma optimasi, dan pemodelan prediktif untuk aplikasi penemuan obat.
+              </p>
+            </div>
+          </div>
+
+          <div class="edu-courses">
+            <span class="courses-label">Mata Kuliah Relevan:</span>
+            <div class="chip-group">
+              <span class="chip">Machine Learning</span>
+              <span class="chip">Database Systems</span>
+              <span class="chip">Probability &amp; Statistics</span>
+              <span class="chip">Data Structures &amp; Algorithms</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== 5. PENGALAMAN ===================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Pengalaman</span>
+          <h2 class="section-title">Magang &amp; Kepemimpinan Organisasi</h2>
+          <p class="section-subtitle">
+            Pengalaman praktis di industri pengembangan perangkat lunak berbasis AI serta pengelolaan program dan tim di organisasi.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1: Magang -->
+          <article class="timeline-item" data-aos="fade-up">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">Jul 2025 – Sep 2025</span>
+                  <h3 class="timeline-role">Software Engineer Intern</h3>
+                  <p class="timeline-org">PT Formasi Agung Selaras • Jakarta, Indonesia</p>
+                </div>
+                <span class="type-badge">Magang</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Menguji dan menganalisis berbagai platform generator gambar AI menggunakan prompt JSON terstruktur,
+                  menghasilkan <strong>300+ gambar AI yang konsisten</strong> serta mengidentifikasi format prompt yang
+                  memberikan keluaran paling andal berdasarkan perbandingan hasil.
+                </li>
+                <li>
+                  Berkontribusi dalam pengembangan <em>chatbot</em> AI untuk situs web perusahaan, termasuk integrasi
+                  basis data <strong>MySQL</strong> untuk pengelolaan data.
+                </li>
+                <li>
+                  Berkolaborasi dengan tim <em>engineering</em> untuk menelusuri kendala teknis, memvalidasi hasil,
+                  dan menyempurnakan solusi.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 2: Himpunan -->
+          <article class="timeline-item" data-aos="fade-up" data-aos-delay="80">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">2024 – 2025</span>
+                  <h3 class="timeline-role">Staf Divisi Kemahasiswaan (Student Affairs Division)</h3>
+                  <p class="timeline-org">Himpunan Mahasiswa S1 Informatika, Telkom University • Bandung, Indonesia</p>
+                </div>
+                <span class="type-badge org">Organisasi</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Menjalankan <strong>7 program kerja kemahasiswaan</strong> dari tahap perencanaan hingga penyelesaian
+                  melalui pendelegasian tugas dan pemantauan progres terhadap lini masa serta target.
+                </li>
+                <li>
+                  Berkolaborasi dengan divisi internal untuk mengatasi kendala operasional dan mendukung
+                  pengambilan keputusan program berbasis data.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 3: Anniv Insight -->
+          <article class="timeline-item" data-aos="fade-up" data-aos-delay="140">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">2024 – 2025</span>
+                  <h3 class="timeline-role">Wakil Koordinator Divisi Logistik</h3>
+                  <p class="timeline-org">Anniv Insight (INSIGHT Anniversary 2025)</p>
+                </div>
+                <span class="type-badge org">Kepanitiaan</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>
+                  Memimpin tim logistik beranggotakan <strong>6 orang</strong>, merencanakan serta mengawasi pengelolaan
+                  peralatan, perlengkapan, dan inventaris acara.
+                </li>
+                <li>
+                  Memelihara catatan inventaris yang akurat untuk melacak peralatan dan material guna menjamin
+                  akurasi data dan ketersediaan sumber daya saat dibutuhkan.
+                </li>
+                <li>
+                  Berkoordinasi dengan panitia dan vendor untuk menyelesaikan kendala logistik serta memastikan
+                  pelaksanaan acara berjalan tepat waktu.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. DEMONSTRASI INTERAKTIF ===================== -->
+    <section class="section" id="demos">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Demonstrasi Interaktif</span>
+          <h2 class="section-title">Eksplorasi Visualisasi &amp; Simulasi Model</h2>
+          <p class="section-subtitle">
+            Pratinjau interaktif yang merepresentasikan pendekatan analitis pada proyek dasbor lalu lintas
+            dan penelitian prediksi inhibitor ULK1.
+          </p>
+        </div>
+
+        <div class="demos-grid">
+          <!-- Demo 1: Visualisasi Pola Kecelakaan Lalu Lintas -->
+          <article class="demo-card glass-card" data-aos="fade-up">
+            <div class="demo-header">
+              <div>
+                <span class="demo-kicker">Simulasi Proyek Visualisasi Data</span>
+                <h3>Pola Jam Sibuk Kecelakaan Lalu Lintas</h3>
+              </div>
+              <span class="pill-badge">Chart.js</span>
+            </div>
+
+            <p class="demo-desc">
+              Pilih kombinasi filter area dan batas kecepatan untuk mengamati pola distribusi per jam
+              berdasarkan temuan proyek (puncak jam sibuk 07:00–09:00 &amp; 15:00–18:00).
+            </p>
+
+            <div class="demo-controls">
+              <div class="control-group">
+                <label for="demo-area-filter">Filter Area</label>
+                <select id="demo-area-filter" class="demo-select">
+                  <option value="all">Semua Area (Gabungan)</option>
+                  <option value="urban">Perkotaan (Urban)</option>
+                  <option value="rural">Pedesaan (Rural)</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="demo-speed-filter">Batas Kecepatan</label>
+                <select id="demo-speed-filter" class="demo-select">
+                  <option value="all">Semua Batas Kecepatan</option>
+                  <option value="low">Rendah (&le; 40 mph)</option>
+                  <option value="high">Tinggi (&gt; 40 mph)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="chart-wrapper">
+              <canvas id="accident-demo-chart" aria-label="Grafik simulasi distribusi kecelakaan per jam"></canvas>
+            </div>
+
+            <div class="demo-metrics-row" id="accident-demo-metrics">
+              <div class="mini-metric">
+                <span class="mini-label">Puncak Pagi</span>
+                <strong id="metric-morning">07:00–09:00</strong>
+              </div>
+              <div class="mini-metric">
+                <span class="mini-label">Puncak Sore</span>
+                <strong id="metric-evening">15:00–18:00</strong>
+              </div>
+              <div class="mini-metric">
+                <span class="mini-label">Indeks Keparahan</span>
+                <strong id="metric-severity">Sedang</strong>
+              </div>
+            </div>
+
+            <p class="demo-note">
+              <i data-lucide="info"></i>
+              <span>Catatan: Grafik ini merupakan simulasi data ilustratif di sisi klien yang merefleksikan temuan analisis pada 132.000+ rekaman proyek.</span>
+            </p>
+          </article>
+
+          <!-- Demo 2: Simulator Model GSO-SVM -->
+          <article class="demo-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="demo-header">
+              <div>
+                <span class="demo-kicker">Simulasi Proyek Machine Learning</span>
+                <h3>Simulator Skrining Inhibitor ULK1 (GSO-SVM)</h3>
+              </div>
+              <span class="pill-badge accent">Akurasi Model 92,4%</span>
+            </div>
+
+            <p class="demo-desc">
+              Pilih profil sampel senyawa atau ubah parameter deskriptor simulasi di bawah untuk melihat
+              skor keyakinan klasifikasi secara <em>real-time</em>.
+            </p>
+
+            <div class="sample-presets" role="group" aria-label="Pilih sampel senyawa simulasi">
+              <button type="button" class="preset-btn active" data-preset="kandidat-a">Sampel A (Potensial)</button>
+              <button type="button" class="preset-btn" data-preset="kandidat-b">Sampel B (Menengah)</button>
+              <button type="button" class="preset-btn" data-preset="kandidat-c">Sampel C (Lemah)</button>
+            </div>
+
+            <div class="sliders-stack">
+              <div class="slider-item">
+                <div class="slider-label">
+                  <label for="slider-gso">Skor Fitur Terpilih GSO</label>
+                  <span id="val-gso">0,84</span>
+                </div>
+                <input type="range" id="slider-gso" min="0" max="100" value="84" />
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-label">
+                  <label for="slider-logp">Lipofilisitas Relatif (LogP)</label>
+                  <span id="val-logp">3,2</span>
+                </div>
+                <input type="range" id="slider-logp" min="0" max="60" value="32" />
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-label">
+                  <label for="slider-hbond">Afinitas Ikatan Hidrogen</label>
+                  <span id="val-hbond">78%</span>
+                </div>
+                <input type="range" id="slider-hbond" min="0" max="100" value="78" />
+              </div>
+            </div>
+
+            <div class="prediction-box" id="prediction-box">
+              <div class="prediction-top">
+                <span class="prediction-caption">Hasil Simulasi Klasifikasi</span>
+                <span class="prediction-badge positive" id="prediction-label">Inhibitor ULK1 Aktif</span>
+              </div>
+              <div class="confidence-bar-wrap" aria-hidden="true">
+                <div class="confidence-bar" id="prediction-bar" style="width: 87%;"></div>
+              </div>
+              <div class="prediction-footer">
+                <span>Skor Keyakinan Simulasi</span>
+                <strong id="prediction-score">87,0%</strong>
+              </div>
+            </div>
+
+            <p class="demo-note">
+              <i data-lucide="info"></i>
+              <span>Catatan: Perhitungan ini adalah simulasi front-end untuk mendemonstrasikan alur prediksi; angka akurasi 92,4% berasal dari evaluasi model riset asli.</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. PROYEK ===================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Proyek Pilihan</span>
+          <h2 class="section-title">Rekam Jejak Proyek Data &amp; Machine Learning</h2>
+          <p class="section-subtitle">
+            Seluruh proyek nyata yang dikerjakan mulai dari pipeline otomatisasi API hingga riset klasifikasi berbasis IEEE.
+          </p>
+        </div>
+
+        <!-- Tombol Filter Kategori (diisi otomatis dari data proyek di main.js) -->
+        <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter kategori proyek" data-aos="fade-up"></div>
+
+        <!-- Grid Kartu Proyek (dirender dari data.js melalui main.js) -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. KEAHLIAN ===================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Keahlian</span>
+          <h2 class="section-title">Kompetensi Teknis &amp; Non-Teknis</h2>
+          <p class="section-subtitle">
+            Kombinasi alat analisis data, kueri basis data, pemrograman pembelajaran mesin, serta kemampuan komunikasi.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Kategori 1: Analisis & Visualisasi Data -->
+          <article class="skill-card glass-card" data-aos="fade-up">
+            <div class="skill-card-head">
+              <div class="skill-icon"><i data-lucide="bar-chart-2"></i></div>
+              <h3>Analisis &amp; Visualisasi Data</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><i data-lucide="table"></i> Microsoft Excel</span>
+              <span class="skill-chip"><i data-lucide="pie-chart"></i> Power BI</span>
+              <span class="skill-chip"><i data-lucide="layers"></i> Pandas</span>
+              <span class="skill-chip"><i data-lucide="line-chart"></i> Plotly</span>
+              <span class="skill-chip"><i data-lucide="map"></i> PyDeck</span>
+              <span class="skill-chip"><i data-lucide="monitor"></i> Streamlit</span>
+            </div>
+          </article>
+
+          <!-- Kategori 2: Basis Data -->
+          <article class="skill-card glass-card" data-aos="fade-up" data-aos-delay="60">
+            <div class="skill-card-head">
+              <div class="skill-icon"><i data-lucide="database"></i></div>
+              <h3>Basis Data &amp; Kueri</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><i data-lucide="terminal"></i> SQL</span>
+              <span class="skill-chip"><i data-lucide="hard-drive"></i> MySQL</span>
+              <span class="skill-chip"><i data-lucide="server"></i> PostgreSQL</span>
+              <span class="skill-chip"><i data-lucide="file-digit"></i> SQLite</span>
+            </div>
+          </article>
+
+          <!-- Kategori 3: Pemrograman & AI/ML -->
+          <article class="skill-card glass-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="skill-card-head">
+              <div class="skill-icon"><i data-lucide="cpu"></i></div>
+              <h3>Pemrograman &amp; AI / ML</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><i data-lucide="code-2"></i> Python</span>
+              <span class="skill-chip"><i data-lucide="bot"></i> Scikit-learn</span>
+              <span class="skill-chip"><i data-lucide="git-branch"></i> Support Vector Machine (SVM)</span>
+              <span class="skill-chip"><i data-lucide="sparkles"></i> Glowworm Swarm Optimization</span>
+            </div>
+          </article>
+
+          <!-- Kategori 4: Soft Skills & Bahasa -->
+          <article class="skill-card glass-card" data-aos="fade-up" data-aos-delay="180">
+            <div class="skill-card-head">
+              <div class="skill-icon"><i data-lucide="message-square"></i></div>
+              <h3>Soft Skills &amp; Bahasa</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><i data-lucide="search"></i> Analytical Thinking</span>
+              <span class="skill-chip"><i data-lucide="wrench"></i> Problem Solving</span>
+              <span class="skill-chip"><i data-lucide="shield-check"></i> Critical Thinking</span>
+              <span class="skill-chip"><i data-lucide="messages-square"></i> Communication</span>
+              <span class="skill-chip"><i data-lucide="users"></i> Teamwork</span>
+              <span class="skill-chip"><i data-lucide="clock"></i> Time Management</span>
+              <span class="skill-chip lang"><i data-lucide="globe"></i> Indonesia (Native)</span>
+              <span class="skill-chip lang"><i data-lucide="globe"></i> Inggris (Advanced)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9. SERTIFIKASI & PENGHARGAAN ===================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Sertifikasi &amp; Pencapaian</span>
+          <h2 class="section-title">Kredensial, Pelatihan &amp; Prestasi</h2>
+          <p class="section-subtitle">
+            Sertifikasi pembelajaran terstruktur serta pengakuan akademik di tingkat konferensi internasional.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Sertifikat 1 -->
+          <article class="cert-card glass-card" data-aos="fade-up">
+            <div class="cert-top">
+              <span class="cert-icon"><i data-lucide="badge-check"></i></span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h3>Data Science Fundamentals</h3>
+            <p class="cert-issuer">Dicoding Indonesia</p>
+            <p class="cert-desc">
+              Mempelajari konsep fundamental sains data, siklus analisis data, serta penerapan dasar dalam pengolahan dataset.
+            </p>
+            <!-- TODO: Tambahkan ID kredensial atau tautan verifikasi sertifikat Dicoding Anda jika tersedia -->
+            <span class="cert-id">Kredensial: Tersedia berdasarkan permintaan</span>
+          </article>
+
+          <!-- Sertifikat 2 -->
+          <article class="cert-card glass-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="cert-top">
+              <span class="cert-icon"><i data-lucide="database"></i></span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h3>Structured Query Language (SQL)</h3>
+            <p class="cert-issuer">Dicoding Indonesia</p>
+            <p class="cert-desc">
+              Penguasaan kueri terstruktur, manipulasi tabel, agregasi, dan pengambilan data dari basis data relasional.
+            </p>
+            <!-- TODO: Tambahkan ID kredensial atau tautan verifikasi sertifikat SQL Anda jika tersedia -->
+            <span class="cert-id">Kredensial: Tersedia berdasarkan permintaan</span>
+          </article>
+
+          <!-- Sertifikat 3 -->
+          <article class="cert-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="cert-top">
+              <span class="cert-icon"><i data-lucide="brain"></i></span>
+              <span class="cert-year">2025</span>
+            </div>
+            <h3>AI Fundamentals</h3>
+            <p class="cert-issuer">Dicoding Indonesia</p>
+            <p class="cert-desc">
+              Pemahaman prinsip dasar kecerdasan buatan, pembelajaran mesin, serta penerapannya di berbagai domain.
+            </p>
+            <!-- TODO: Tambahkan ID kredensial atau tautan verifikasi sertifikat AI Fundamentals Anda jika tersedia -->
+            <span class="cert-id">Kredensial: Tersedia berdasarkan permintaan</span>
+          </article>
+
+          <!-- Sertifikat 4 -->
+          <article class="cert-card glass-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="cert-top">
+              <span class="cert-icon"><i data-lucide="cloud"></i></span>
+              <span class="cert-year">2025</span>
+            </div>
+            <h3>Preparation Course for Azure AI Fundamentals (AI-900)</h3>
+            <p class="cert-issuer">Microsoft &amp; Elevate</p>
+            <p class="cert-desc">
+              Kursus persiapan sertifikasi Microsoft Azure AI Fundamentals (AI-900) mencakup layanan AI dan konsep <em>cloud</em>.
+            </p>
+            <!-- TODO: Tambahkan ID kredensial atau sertifikat penyelesaian Microsoft & Elevate Anda jika tersedia -->
+            <span class="cert-id">Kredensial: Tersedia berdasarkan permintaan</span>
+          </article>
+
+          <!-- Pencapaian 1: IEEE Publication -->
+          <article class="cert-card glass-card achievement" data-aos="fade-up" data-aos-delay="200">
+            <div class="cert-top">
+              <span class="cert-icon"><i data-lucide="book-marked"></i></span>
+              <span class="cert-year">2026</span>
+            </div>
+            <h3>Publikasi Ilmiah IEEE (ICICoS 2026)</h3>
+            <p class="cert-issuer">9th International Conference on Informatics and Computational Sciences</p>
+            <p class="cert-desc">
+              Mempublikasikan makalah <em>"Implementation of Glowworm Swarm Optimization-SVM Method for Predicting ULK1 inhibitors as Anti-Cancer Agent"</em> di prosiding IEEE.
+            </p>
+            <!-- TODO: Tambahkan tautan DOI IEEE Xplore setelah tersedia -->
+            <span class="cert-id">Prosiding Konferensi IEEE</span>
+          </article>
+
+          <!-- Pencapaian 2: Best Presenter -->
+          <article class="cert-card glass-card achievement" data-aos="fade-up" data-aos-delay="250">
+            <div class="cert-top">
+              <span class="cert-icon"><i data-lucide="trophy"></i></span>
+              <span class="cert-year">12–13 Agu 2026</span>
+            </div>
+            <h3>Best Presenter (Room 9) – ICICoS 2026</h3>
+            <p class="cert-issuer">Departemen Informatika, Universitas Diponegoro, Semarang</p>
+            <p class="cert-desc">
+              Meraih penghargaan Presenter Terbaik pada sesi Room 9 dalam konferensi internasional ICICoS 2026.
+            </p>
+            <span class="cert-id">Penghargaan Konferensi Internasional</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 10. KONTAK ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Kontak</span>
+          <h2 class="section-title">Informasi Kontak</h2>
+          <p class="section-subtitle">
+            Terbuka untuk kesempatan kerja penuh waktu, magang, maupun kolaborasi proyek analisis data.
+          </p>
+        </div>
+
+        <div class="contact-info-grid" data-aos="fade-up">
+          <div class="contact-item glass-card">
+            <div class="contact-icon"><i data-lucide="mail"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <strong>tafhanrizqann28@gmail.com</strong>
+            </div>
+          </div>
+
+          <div class="contact-item glass-card">
+            <div class="contact-icon"><i data-lucide="phone"></i></div>
+            <div>
+              <span class="contact-label">WhatsApp</span>
+              <strong>+62 822-4033-2161</strong>
+            </div>
+          </div>
+
+          <div class="contact-item glass-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <strong>linkedin.com/in/thafhanrizqan</strong>
+            </div>
+          </div>
+
+          <!-- TODO: Ganti teks username GitHub Anda di bawah ini -->
+          <div class="contact-item glass-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <strong>github.com/username-github-anda (TODO)</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 11. FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Thafhan Rizqan Hasya Fauzani. Dirancang &amp; dikembangkan dengan sepenuh hati.</p>
+      <a href="#hero" class="back-to-top" aria-label="Kembali ke atas halaman">
+        <i data-lucide="arrow-up"></i>
+        <span>Kembali ke Atas</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL DETAIL PROYEK ===================== -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Tutup detail proyek">
+        <i data-lucide="x"></i>
+      </button>
+
+      <div class="modal-image-wrap">
+        <img id="modal-image" src="" alt="" loading="lazy" />
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="pill-badge accent" id="modal-category"></span>
+          <span class="pill-badge" id="modal-year"></span>
+        </div>
+        <h3 id="modal-title"></h3>
+        <p class="modal-subtitle" id="modal-subtitle"></p>
+        <p class="modal-description" id="modal-description"></p>
+
+        <div class="modal-section">
+          <h4>Fitur &amp; Kontribusi Utama</h4>
+          <ul id="modal-features"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Teknologi yang Digunakan</h4>
+          <div class="chip-group" id="modal-tech"></div>
+        </div>
+
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Library Eksternal: Lucide Icons, AOS, Chart.js -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+
+  <!-- Data & Skrip Utama -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

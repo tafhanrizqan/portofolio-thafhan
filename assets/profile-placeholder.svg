@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <!-- TODO: Ganti placeholder ini dengan foto profil asli Anda (misalnya assets/profile.jpg) -->
+  <rect width="400" height="400" fill="#111114"/>
+  <circle cx="200" cy="148" r="58" fill="#18181b" stroke="#27272a" stroke-width="2"/>
+  <path d="M98 340C98 276 144 236 200 236C256 236 302 276 302 340" fill="#18181b" stroke="#27272a" stroke-width="2" stroke-linecap="round"/>
+  <text x="200" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-weight="600" font-size="30" fill="#fafafa">TR</text>
+  <text x="200" y="376" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#71717a">Foto Profil Placeholder (TODO)</text>
+</svg>
