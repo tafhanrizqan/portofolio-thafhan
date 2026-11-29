@@ -13,7 +13,7 @@ window.PORTFOLIO_DATA = {
     'Peneliti Machine Learning'
   ],
 
-  // Daftar lengkap proyek dari CV
+  // Daftar lengkap proyek dari CV — urut: terbaru (2026) di atas, 2025 paling akhir
   projects: [
     {
       id: 'movie-data-pipeline',
@@ -31,10 +31,7 @@ window.PORTFOLIO_DATA = {
         'Menganalisis dataset film dengan Pandas untuk menggali wawasan dan merangkum tren utama.',
         'Mengotomatiskan pembuatan laporan Excel dari hasil analisis untuk meminimalkan intervensi manual pada pelaporan rutin.'
       ],
-      tech: ['Python', 'TMDB API', 'SQLite', 'Pandas', 'Microsoft Excel'],
-      // TODO: Ganti tautan placeholder di bawah dengan URL repositori GitHub / demo proyek Anda
-      githubUrl: 'https://github.com/username-github-anda/movie-data-pipeline',
-      demoUrl: ''
+      tech: ['Python', 'TMDB API', 'SQLite', 'Pandas', 'Microsoft Excel']
     },
     {
       id: 'global-road-accident-dashboard',
@@ -53,10 +50,7 @@ window.PORTFOLIO_DATA = {
         'Merancang 10 studi kasus analitis: tren bulanan dengan moving average 3 bulan, komposisi keparahan, heatmap jam vs hari, batas kecepatan, cuaca, pencahayaan, permukaan jalan, jenis kendaraan, perkotaan vs pedesaan, dan peta hotspot berbobot keparahan.',
         'Menemukan pola puncak jam sibuk hari kerja (07:00–09:00 dan 15:00–18:00) serta tingkat keparahan lebih tinggi di area pedesaan dan pada batas kecepatan tinggi.'
       ],
-      tech: ['Python', 'Streamlit', 'Pandas', 'Plotly', 'PyDeck'],
-      // TODO: Ganti tautan placeholder di bawah dengan URL GitHub & aplikasi Streamlit live Anda
-      githubUrl: 'https://github.com/username-github-anda/road-accident-dashboard',
-      demoUrl: 'https://contoh-streamlit-app.streamlit.app'
+      tech: ['Python', 'Streamlit', 'Pandas', 'Plotly', 'PyDeck']
     },
     {
       id: 'ulk1-gso-svm',
@@ -74,10 +68,26 @@ window.PORTFOLIO_DATA = {
         'Menerapkan algoritma Glowworm Swarm Optimization (GSO) bersama pengklasifikasi SVM untuk memprediksi inhibitor ULK1 sebagai agen antikanker.',
         'Mencapai akurasi 92,4% pada model akhir dan mempublikasikan hasilnya dalam prosiding konferensi internasional IEEE ICICoS 2026.'
       ],
-      tech: ['Python', 'Scikit-learn', 'SVM', 'Glowworm Swarm Optimization', 'Predictive Modeling'],
-      // TODO: Ganti tautan placeholder di bawah dengan URL GitHub & tautan DOI publikasi IEEE Anda
-      githubUrl: 'https://github.com/username-github-anda/ulk1-gso-svm',
-      demoUrl: ''
+      tech: ['Python', 'Scikit-learn', 'SVM', 'Glowworm Swarm Optimization', 'Predictive Modeling']
+    },
+    {
+      id: 'co-level-prediction',
+      title: 'Prediksi Kadar CO untuk Pemantauan Rumah Lansia',
+      subtitle: 'Perbandingan Model Regresi (Linear Regression, Decision Tree, Random Forest) – Proyek Mata Kuliah Machine Learning',
+      category: 'Machine Learning',
+      year: '2025',
+      image: 'assets/project-co-prediction.svg', // TODO: Ganti dengan tangkapan layar proyek asli
+      shortDesc:
+        'Pipeline regresi Python untuk memprediksi kadar karbon monoksida (CO) di rumah lansia dari data suhu, kelembaban, CO₂, dan sensor gas MOX (416.153 rekaman UCI ML Repository). Random Forest mencapai R² 0,9455.',
+      fullDesc:
+        'Proyek mata kuliah Machine Learning yang dikerjakan bersama tim beranggotakan 3 orang dan didokumentasikan dalam laporan proyek. Pipeline ini membandingkan tiga model regresi untuk memprediksi kadar CO dari data sensor lingkungan sebagai bagian dari sistem pemantauan dini risiko bagi lansia yang tinggal sendiri.',
+      features: [
+        'Membangun pipeline regresi menggunakan Python (Pandas, Scikit-learn, Seaborn, Matplotlib) untuk memprediksi kadar CO dari data suhu, kelembaban, CO₂, dan sensor gas MOX dengan 416.153 rekaman dari UCI Machine Learning Repository.',
+        'Membersihkan data dengan memeriksa nilai hilang dan duplikat, menghapus outlier menggunakan ambang Z-score, lalu membagi data 70:30 untuk pelatihan dan pengujian.',
+        'Membandingkan Linear Regression, Decision Tree, dan Random Forest menggunakan metrik MAE, RMSE, dan R². Random Forest meraih R² 0,9455 (MAE 4,04; RMSE 8,40) pada data uji, jauh di atas Linear Regression (R² 0,5210), membuktikan hubungan CO–sensor bersifat non-linear.',
+        'Memvisualisasikan nilai aktual vs. prediksi untuk setiap model dan menganalisis hasilnya guna mendukung deteksi dini risiko pada pemantauan rumah lansia.'
+      ],
+      tech: ['Python', 'Pandas', 'Scikit-learn', 'Seaborn', 'Matplotlib', 'Random Forest', 'Decision Tree', 'Linear Regression']
     }
   ],
 
