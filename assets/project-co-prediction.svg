@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <!-- TODO: Ganti dengan tangkapan layar proyek CO Level Prediction Anda -->
+  <rect width="640" height="360" fill="#0e0e11"/>
+
+  <!-- Kartu Metrik Atas -->
+  <rect x="36" y="30" width="136" height="70" rx="10" fill="#141418" stroke="#27272a"/>
+  <text x="52" y="56" font-family="sans-serif" font-size="11" fill="#a1a1aa">Total Rekaman</text>
+  <text x="52" y="80" font-family="sans-serif" font-weight="600" font-size="20" fill="#fafafa">416.153</text>
+
+  <rect x="184" y="30" width="136" height="70" rx="10" fill="#141418" stroke="#27272a"/>
+  <text x="200" y="56" font-family="sans-serif" font-size="11" fill="#a1a1aa">Random Forest R²</text>
+  <text x="200" y="80" font-family="sans-serif" font-weight="600" font-size="20" fill="#5eead4">0,9455</text>
+
+  <rect x="332" y="30" width="136" height="70" rx="10" fill="#141418" stroke="#27272a"/>
+  <text x="348" y="56" font-family="sans-serif" font-size="11" fill="#a1a1aa">Linear Reg R²</text>
+  <text x="348" y="80" font-family="sans-serif" font-weight="600" font-size="20" fill="#52525b">0,5210</text>
+
+  <rect x="480" y="30" width="124" height="70" rx="10" fill="#141418" stroke="#27272a"/>
+  <text x="496" y="56" font-family="sans-serif" font-size="11" fill="#a1a1aa">Split Data</text>
+  <text x="496" y="80" font-family="sans-serif" font-weight="600" font-size="20" fill="#fafafa">70 : 30</text>
+
+  <!-- Panel Grafik Actual vs Predicted -->
+  <rect x="36" y="118" width="368" height="210" rx="10" fill="#141418" stroke="#27272a"/>
+  <text x="52" y="146" font-family="monospace" font-size="12" fill="#5eead4">Actual vs Predicted — CO Level</text>
+
+  <!-- Sumbu -->
+  <line x1="68" y1="290" x2="380" y2="290" stroke="#27272a" stroke-width="1"/>
+  <line x1="68" y1="160" x2="68" y2="290" stroke="#27272a" stroke-width="1"/>
+
+  <!-- Garis ideal diagonal -->
+  <line x1="80" y1="280" x2="368" y2="168" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Scatter Random Forest (teal, rapat di garis) -->
+  <circle cx="110" cy="268" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+  <circle cx="140" cy="250" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+  <circle cx="170" cy="234" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+  <circle cx="200" cy="219" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+  <circle cx="230" cy="208" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+  <circle cx="260" cy="195" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+  <circle cx="290" cy="183" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+  <circle cx="320" cy="174" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+  <circle cx="350" cy="168" r="3.5" fill="#5eead4" fill-opacity="0.75"/>
+
+  <!-- Scatter Linear Regression (abu-abu, menyebar jauh) -->
+  <circle cx="115" cy="254" r="3" fill="#52525b"/>
+  <circle cx="145" cy="232" r="3" fill="#52525b"/>
+  <circle cx="175" cy="215" r="3" fill="#52525b"/>
+  <circle cx="205" cy="230" r="3" fill="#52525b"/>
+  <circle cx="235" cy="195" r="3" fill="#52525b"/>
+  <circle cx="265" cy="178" r="3" fill="#52525b"/>
+  <circle cx="295" cy="202" r="3" fill="#52525b"/>
+  <circle cx="325" cy="186" r="3" fill="#52525b"/>
+  <circle cx="355" cy="176" r="3" fill="#52525b"/>
+
+  <!-- Legend -->
+  <circle cx="84" cy="315" r="5" fill="#5eead4"/>
+  <text x="94" y="319" font-family="sans-serif" font-size="11" fill="#a1a1aa">Random Forest</text>
+  <circle cx="200" cy="315" r="5" fill="#52525b"/>
+  <text x="210" y="319" font-family="sans-serif" font-size="11" fill="#a1a1aa">Linear Regression</text>
+
+  <!-- Panel Model Comparison -->
+  <rect x="416" y="118" width="188" height="210" rx="10" fill="#141418" stroke="#27272a"/>
+  <text x="432" y="146" font-family="monospace" font-size="12" fill="#5eead4">Model Comparison</text>
+
+  <text x="432" y="174" font-family="sans-serif" font-size="11" fill="#a1a1aa">Random Forest</text>
+  <rect x="432" y="182" width="152" height="8" rx="4" fill="#27272a"/>
+  <rect x="432" y="182" width="143" height="8" rx="4" fill="#5eead4"/>
+  <text x="432" y="210" font-family="monospace" font-size="10" fill="#71717a">R²=0.9455  MAE=4.04</text>
+
+  <text x="432" y="236" font-family="sans-serif" font-size="11" fill="#a1a1aa">Decision Tree</text>
+  <rect x="432" y="244" width="152" height="8" rx="4" fill="#27272a"/>
+  <rect x="432" y="244" width="128" height="8" rx="4" fill="#3f3f46"/>
+  <text x="432" y="270" font-family="monospace" font-size="10" fill="#71717a">R²=0.8420  MAE=5.21</text>
+
+  <text x="432" y="296" font-family="sans-serif" font-size="11" fill="#a1a1aa">Linear Regression</text>
+  <rect x="432" y="304" width="152" height="8" rx="4" fill="#27272a"/>
+  <rect x="432" y="304" width="79" height="8" rx="4" fill="#27272a" stroke="#3f3f46"/>
+  <text x="432" y="330" font-family="monospace" font-size="10" fill="#71717a">R²=0.5210  MAE=22.1</text>
+</svg>
