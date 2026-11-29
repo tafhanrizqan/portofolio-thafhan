@@ -298,16 +298,12 @@ select {
 }
 
 .logo-mark {
-  display: grid;
-  place-items: center;
   width: 32px;
   height: 32px;
-  border-radius: 8px;
-  background: var(--btn-primary-bg);
-  color: var(--btn-primary-text);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 600;
+  border-radius: 50%; /* atau 8px jika ingin kotak tumpul */
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid var(--border-subtle);
 }
 
 .accent-dot {
@@ -1314,16 +1310,22 @@ select {
 }
 
 /* =========================================================
-   10. KONTAK (INFORMASI STATIS)
+   10. KONTAK
    ========================================================= */
-.contact-info-grid {
+.contact-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.contact-cards {
+  display: grid;
+  gap: 12px;
 }
 
 .contact-item {
-  padding: 18px 20px;
+  padding: 16px 18px;
   display: flex;
   align-items: center;
   gap: 14px;
@@ -1353,9 +1355,57 @@ select {
 }
 
 .contact-item strong {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 500;
   word-break: break-word;
+}
+
+.contact-arrow {
+  margin-left: auto;
+  width: 16px;
+  height: 16px;
+  color: var(--text-muted);
+}
+
+.contact-form {
+  padding: 26px;
+  display: grid;
+  gap: 16px;
+}
+
+.form-group {
+  display: grid;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border-radius: 9px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  transition: border-color var(--transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--border-strong);
+}
+
+.form-status {
+  font-size: 0.84rem;
+  min-height: 1.2em;
+  color: var(--accent);
 }
 
 /* =========================================================
@@ -1499,18 +1549,13 @@ select {
    RESPONSIF (Tablet & Mobile)
    ========================================================= */
 @media (max-width: 960px) {
-  .hero-grid {
+  .hero-grid,
+  .contact-grid {
     grid-template-columns: 1fr;
   }
 
   .hero-visual {
     max-width: 480px;
-  }
-}
-
-@media (max-width: 680px) {
-  .contact-info-grid {
-    grid-template-columns: 1fr;
   }
 }
 
